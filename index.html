@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi - Dyza</title>
+    <style>
+        /* Gaya Dasar */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        /* Navigasi Responsif */
+        nav {
+            background: #2c3e50;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 5px 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid rgba(255,255,255,0.2);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            display: block;
+            margin: 0 auto 20px;
+            transition: transform 0.3s;
+            /* Placeholder jika gambar lokal tidak ditemukan */
+            background-color: #ccc; 
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        header h1 {
+            margin: 10px 0;
+            font-size: 2.2rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Kontainer Utama Responsif */
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: -30px auto 40px;
+            padding: 25px;
+            background: #fff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 12px;
+        }
+
+        section {
+            padding: 20px 0;
+        }
+
+        h2 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            color: #2c3e50;
+            font-size: 1.5rem;
+        }
+
+        /* List Keahlian Flexible */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: #3498db;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            flex-grow: 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .container { width: 95%; margin-top: 10px; padding: 15px; }
+            nav a { margin: 5px 10px; font-size: 0.9rem; }
+            .profile-img { width: 120px; height: 120px; }
+        }
+
+        @media (min-width: 992px) {
+            header { padding: 100px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+<!-- Edit bagian header -->
+    <header>
+        <!-- GANTI URL DI BAWAH INI DENGAN LINK FOTO ONLINE ANDA -->
+        <img src="opet.jpg" alt="Foto Dyza" class="profile-img">
+        <h1>Halo, Saya Surya Dyka</h1>
+        <p>Web Developer | Desainer Grafis | Antusias Teknologi</p>
+    </header>
+    <audio id="bgm" src="pujian.mp3" loop></audio>        <div class="music-container">
+            <span class="music-title">🎵music.favorite</span>
+            <audio id="myAudio" autoplay loop controls>
+                <source src="pole.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+        </div>
+
+    <div class="container">
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya adalah seorang pelajar yang berdedikasi dengan minat besar dalam pengembangan teknologi web. 
+                Saya senang memecahkan masalah kompleks dan menciptakan pengalaman pengguna yang intuitif. 
+            </p>
+        </section>
+        <section id="keahlian">
+            <h2>Keahlian Utama</h2>
+            <ul class="skills-list">
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>UI/UX Design</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <section id="kontak">
+            <h2>Hubungi Saya</h2>
+            <p>Jika Anda tertarik untuk berkolaborasi, silakan hubungi melalui:</p>
+            <ul style="list-style: none; padding: 0;">
+                <li>📧 Email: <strong>dyka@gmail.com</strong></li>
+                <li>🔗 LinkedIn: <strong>linkedin.com/in/Dykan</strong></li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Surya Dyka. Dibuat dengan semangat.
+    </footer>
+
+</body>
+</html>.
